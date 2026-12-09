@@ -1,0 +1,16 @@
+{
+  "schema": "taskwatcher.publication/v1",
+  "id": "2a77a1db-f3cf-11f1-aeeb-bc241126c1af",
+  "name": "ПоискИЗаменаЗначений ",
+  "internal_name": "ПоискИЗаменаЗначений",
+  "kind": "processor",
+  "file": "ПоискИЗаменаЗначений.epf",
+  "version": 1,
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-09",
+      "sha256": "e3a44e1d92ba844fab5782b317becb9df3ad1587617447d0c67148dcd0a6fe34"
+    }
+  ]
+}
